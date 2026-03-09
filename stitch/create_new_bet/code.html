@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create New Bet | BET</title>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#7f13ec",
+                        "background-light": "#f7f6f8",
+                        "background-dark": "#191022",
+                        "surface-dark": "#2a1b38",
+                        "surface-darker": "#21152c",
+                        "border-dark": "#3d2752",
+                        "text-muted": "#a89ab5"
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Spline Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-dark px-10 py-4 bg-surface-darker">
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined text-3xl">casino</span>
+<h2 class="text-slate-100 text-xl font-bold leading-tight tracking-[-0.015em]">BET</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="flex items-center gap-9">
+<a class="text-text-muted hover:text-slate-100 transition-colors text-sm font-medium leading-normal" href="#">Dashboard</a>
+<a class="text-primary font-bold text-sm leading-normal border-b-2 border-primary pb-1" href="#">Create Bet</a>
+<a class="text-text-muted hover:text-slate-100 transition-colors text-sm font-medium leading-normal" href="#">Leaderboard</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="flex gap-2">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-surface-dark hover:bg-border-dark transition-colors text-slate-100">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-surface-dark hover:bg-border-dark transition-colors text-slate-100">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+<div class="flex items-center gap-3 pl-4 border-l border-border-dark">
+<div class="flex flex-col items-end">
+<span class="text-sm font-bold text-slate-100">1,250 Aura</span>
+<span class="text-xs text-text-muted">Balance</span>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-10 w-10 border-2 border-primary" data-alt="User profile avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBCd1FWpkt5XxEKhJh8tL1H2m4MO5u7HkK0J5bomodWoZzsrJ7tqNgf_ppCKGPrZG_-qKeB32n4stz9w_Emnvi016LfaBfifa_iFkoCkNxqG6tL8pMvIYR1-qsewZ6gaaeXozrpit6-TlbR00r_OYbZSjGqlPbsTl3ZihpUOrd3JTcFvnvomwqxmN_iAUuvsWR4MXvCI-R-MYYLT2LXYYpncp887oOlzEzkbNjuD2kXf1hd4Gg442GlaLBvw23JktDMX37S_NnmE_Qi');"></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-8 px-8 gap-8 max-w-[1400px] mx-auto w-full">
+<div class="flex flex-col flex-1 max-w-[800px]">
+<div class="flex flex-wrap justify-between gap-3 mb-8">
+<div class="flex flex-col gap-2">
+<h1 class="text-slate-100 text-4xl font-black leading-tight tracking-[-0.033em]">Create New Bet</h1>
+<p class="text-text-muted text-base font-normal leading-normal">Set up a wager for you and your friends using Aura.</p>
+</div>
+</div>
+<div class="bg-surface-darker rounded-xl border border-border-dark p-6 shadow-lg flex flex-col gap-6">
+<div class="flex flex-col gap-4">
+<label class="flex flex-col flex-1">
+<span class="text-slate-100 text-sm font-bold leading-normal pb-2">Topic</span>
+<input class="form-input flex w-full flex-1 resize-none overflow-hidden rounded-lg text-slate-100 focus:outline-none focus:ring-2 focus:ring-primary border border-border-dark bg-surface-dark h-12 placeholder:text-text-muted px-4 text-base font-normal transition-all" placeholder="e.g., Will it rain tomorrow?" type="text"/>
+</label>
+</div>
+<div class="flex flex-col gap-4">
+<label class="flex flex-col flex-1">
+<span class="text-slate-100 text-sm font-bold leading-normal pb-2 flex justify-between">
+                                Description
+                                <span class="text-xs font-normal text-text-muted">Optional</span>
+</span>
+<textarea class="form-textarea flex w-full flex-1 resize-y overflow-hidden rounded-lg text-slate-100 focus:outline-none focus:ring-2 focus:ring-primary border border-border-dark bg-surface-dark min-h-[100px] placeholder:text-text-muted p-4 text-base font-normal transition-all" placeholder="Add details, rules, and specific conditions for this bet..."></textarea>
+</label>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-4">
+<span class="text-slate-100 text-sm font-bold leading-normal pb-1">Bet Type</span>
+<div class="flex rounded-lg bg-surface-dark p-1 border border-border-dark">
+<button class="flex-1 py-2 px-4 rounded-md bg-primary text-slate-100 text-sm font-bold shadow-sm transition-all">Yes / No</button>
+<button class="flex-1 py-2 px-4 rounded-md text-text-muted hover:text-slate-100 text-sm font-medium transition-all">Multiple Choice</button>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<label class="flex flex-col flex-1">
+<span class="text-slate-100 text-sm font-bold leading-normal pb-2">Win Prize Type</span>
+<div class="relative">
+<select class="form-select flex w-full appearance-none rounded-lg text-slate-100 focus:outline-none focus:ring-2 focus:ring-primary border border-border-dark bg-surface-dark h-12 pl-4 pr-10 text-base font-normal transition-all cursor-pointer">
+<option value="fixed">Fixed Pool (Winner takes all)</option>
+<option value="dynamic">Dynamic Odds (Proportional)</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-text-muted">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-4">
+<span class="text-slate-100 text-sm font-bold leading-normal pb-1">Difficulty / Odds</span>
+<div class="flex rounded-lg bg-surface-dark p-1 border border-border-dark">
+<button class="flex-1 py-2 px-3 rounded-md text-text-muted hover:text-slate-100 text-sm font-medium transition-all">Easy</button>
+<button class="flex-1 py-2 px-3 rounded-md bg-border-dark text-slate-100 text-sm font-bold shadow-sm transition-all">Medium</button>
+<button class="flex-1 py-2 px-3 rounded-md text-text-muted hover:text-slate-100 text-sm font-medium transition-all">Hard</button>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<label class="flex flex-col flex-1">
+<span class="text-slate-100 text-sm font-bold leading-normal pb-2">End Date &amp; Time</span>
+<div class="relative">
+<input class="form-input flex w-full rounded-lg text-slate-100 focus:outline-none focus:ring-2 focus:ring-primary border border-border-dark bg-surface-dark h-12 pl-4 pr-4 text-base font-normal transition-all [color-scheme:dark]" type="datetime-local"/>
+</div>
+</label>
+</div>
+</div>
+<div class="flex flex-col gap-4 pt-4 border-t border-border-dark">
+<label class="flex flex-col flex-1">
+<span class="text-slate-100 text-sm font-bold leading-normal pb-2">Initial Stake (Aura)</span>
+<div class="relative flex items-center">
+<span class="absolute left-4 text-primary font-bold">A</span>
+<input class="form-input flex w-full rounded-lg text-slate-100 focus:outline-none focus:ring-2 focus:ring-primary border border-border-dark bg-surface-dark h-12 pl-10 pr-4 text-base font-normal transition-all" min="10" placeholder="100" type="number"/>
+</div>
+<span class="text-xs text-text-muted mt-2">Minimum stake is 10 Aura. Your current balance: 1,250 Aura.</span>
+</label>
+</div>
+<div class="flex justify-end gap-4 mt-4">
+<button class="px-6 py-3 rounded-lg text-text-muted hover:text-slate-100 font-bold transition-colors">Cancel</button>
+<button class="px-8 py-3 rounded-lg bg-primary hover:bg-primary/80 text-white font-bold transition-colors shadow-lg shadow-primary/20 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">rocket_launch</span>
+                            Launch Bet
+                        </button>
+</div>
+</div>
+</div>
+<aside class="hidden lg:flex flex-col w-[320px] shrink-0 gap-6">
+<div class="bg-surface-darker rounded-xl border border-primary/30 p-5 shadow-lg relative overflow-hidden flex flex-col gap-4">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-primary/20 rounded-full blur-xl"></div>
+<div class="flex items-center gap-2 relative z-10">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+<h3 class="text-slate-100 font-bold">AI Assistant</h3>
+</div>
+<div class="text-sm text-text-muted leading-relaxed relative z-10">
+                        I can help you craft the perfect bet. Start typing a topic, and I'll analyze its fairness and suggest improvements.
+                    </div>
+<div class="bg-surface-dark rounded-lg p-4 border border-border-dark mt-2 relative z-10 flex flex-col gap-3">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-green-400 text-sm mt-0.5">check_circle</span>
+<div>
+<h4 class="text-slate-100 text-sm font-bold mb-1">Fairness Check</h4>
+<p class="text-xs text-text-muted">Waiting for topic input...</p>
+</div>
+</div>
+</div>
+<div class="mt-2 relative z-10">
+<h4 class="text-slate-100 text-xs font-bold uppercase tracking-wider mb-3 text-text-muted">Trending Suggestions</h4>
+<div class="flex flex-col gap-2">
+<button class="text-left px-3 py-2 rounded-lg bg-surface-dark hover:bg-border-dark border border-transparent hover:border-primary/50 text-sm text-slate-100 transition-all flex items-center gap-2 group">
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary text-sm transition-colors">trending_up</span>
+                                Next F1 Race Winner
+                            </button>
+<button class="text-left px-3 py-2 rounded-lg bg-surface-dark hover:bg-border-dark border border-transparent hover:border-primary/50 text-sm text-slate-100 transition-all flex items-center gap-2 group">
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary text-sm transition-colors">movie</span>
+                                Oscar Best Picture 2024
+                            </button>
+<button class="text-left px-3 py-2 rounded-lg bg-surface-dark hover:bg-border-dark border border-transparent hover:border-primary/50 text-sm text-slate-100 transition-all flex items-center gap-2 group">
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary text-sm transition-colors">sports_esports</span>
+                                League Worlds Champion
+                            </button>
+</div>
+</div>
+</div>
+<div class="bg-surface-darker rounded-xl border border-border-dark p-5 shadow-lg flex flex-col gap-3">
+<h3 class="text-slate-100 font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-text-muted">info</span>
+                        Tips for Good Bets
+                    </h3>
+<ul class="text-sm text-text-muted flex flex-col gap-2 pl-6 list-disc marker:text-primary">
+<li>Ensure the outcome is objectively verifiable.</li>
+<li>Set a clear end date before the event happens.</li>
+<li>Provide source links in the description if needed.</li>
+</ul>
+</div>
+</aside>
+</main>
+</div>
+</div>
+</body></html>
